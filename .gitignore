@@ -1,0 +1,46 @@
+# Raw datasets & large archives (>50 MB)
+data/
+*.csv
+*.tsv
+*.zip
+*.tar
+*.tar.gz
+*.parquet
+SMSSpamCollection
+
+# Saved model checkpoints & weights (>50 MB)
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.onnx
+*.safetensors
+
+# Python & Jupyter temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+.env
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
